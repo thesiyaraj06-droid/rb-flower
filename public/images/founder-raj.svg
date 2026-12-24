@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <rect width="400" height="500" fill="#ece9e2"/>
+  <rect x="20" y="20" width="360" height="460" rx="14" stroke="#8c7862" stroke-opacity="0.35" stroke-dasharray="6 6"/>
+  <circle cx="200" cy="195" r="56" fill="#f7f6f2" stroke="#8c7862" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="200" cy="180" r="18" fill="#8c7862" fill-opacity="0.25"/>
+  <path d="M168 232 C176 208 224 208 232 232" fill="#8c7862" fill-opacity="0.25"/>
+  <text x="50%" y="295" dominant-baseline="middle" text-anchor="middle" fill="#1e1d1b" font-family="Georgia, serif" font-size="24" font-weight="600">Raj Thesiya</text>
+  <text x="50%" y="328" dominant-baseline="middle" text-anchor="middle" fill="#8c7862" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="2.5">FOUNDER · RB FLOWER</text>
+  <text x="50%" y="370" dominant-baseline="middle" text-anchor="middle" fill="#78746c" font-family="Helvetica, Arial, sans-serif" font-size="11">Send portrait or upload in /admin</text>
+</svg>

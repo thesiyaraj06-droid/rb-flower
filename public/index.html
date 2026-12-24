@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RB Flower — Luxury Floral Design, Bouquets &amp; Wedding Decor | Raj Thesiya</title>
+  <meta name="description" content="RB Flower by Raj Thesiya — Luxury wedding florals, handcrafted mogra varmalas, bridal bouquets, car decor, and custom fresh flower styling." />
+  <meta name="theme-color" content="#f7f6f2" />
+  <meta property="og:title" content="RB Flower — Luxury Floral Design &amp; Wedding Decor" />
+  <meta property="og:description" content="Fresh blooms, handcrafted garlands, bridal bouquets, and bespoke wedding decor by Raj Thesiya." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <!-- Custom Desktop Cursor -->
+  <div id="custom-cursor" class="custom-cursor" aria-hidden="true">
+    <span id="cursor-label" class="cursor-label"></span>
+  </div>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" role="status" aria-label="Loading RB Flower">
+    <div class="preloader-card">
+      <div class="preloader-top">
+        <span class="mono-meta" id="preloader-booking">BOOKING 2026 / 2027</span>
+        <button id="preloader-skip" class="preloader-skip" type="button" data-cursor="SKIP">SKIP</button>
+      </div>
+      <div class="preloader-frame-wrap">
+        <img id="preloader-img" src="/images/flower-arch.jpg" alt="" class="preloader-img" />
+        <div class="preloader-counter" id="preloader-counter">01 / 06</div>
+      </div>
+      <div class="preloader-middle">
+        <img src="/images/rb-logo.svg" alt="RB Flower Logo" class="rb-logo-img rb-logo-img-lg" />
+        <p id="preloader-title" class="preloader-title">Courtyard Arch</p>
+      </div>
+      <div class="preloader-bar-track">
+        <div id="preloader-bar" class="preloader-bar-fill"></div>
+      </div>
+      <div class="preloader-bottom">
+        <span class="mono-meta">FRESH DAILY BLOOMS</span>
+        <span class="mono-meta">RB FLOWER · ATELIER</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Frosted Pill Header -->
+  <header class="site-header" id="site-header">
+    <nav class="header-pill" aria-label="Primary Navigation">
+      <a href="#home" class="pill-logo" data-cursor="HOME" aria-label="RB Flower Home">
+        <img src="/images/rb-logo.svg" alt="RB Flower" class="rb-logo-img" />
+        <span class="brand-monogram">RB</span>
+        <span class="brand-word">FLOWER</span>
+      </a>
+      <span class="pill-divider" aria-hidden="true"></span>
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-overlay"
+        aria-label="Open navigation menu"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Full-Screen Numbered Overlay Menu -->
+  <div id="nav-overlay" class="nav-overlay" aria-hidden="true">
+    <div class="nav-overlay-inner">
+      <div class="nav-overlay-links">
+        <span class="mono-meta nav-label">INDEX · NAVIGATION</span>
+        <ul class="overlay-list">
+          <li><a href="#home" class="overlay-link" data-index="01"><span class="ov-num">01</span><span class="ov-text">Home</span></a></li>
+          <li><a href="#studio" class="overlay-link" data-index="02"><span class="ov-num">02</span><span class="ov-text">About RB</span></a></li>
+          <li><a href="#work" class="overlay-link" data-index="03"><span class="ov-num">03</span><span class="ov-text">Flowers</span></a></li>
+          <li><a href="#showcase" class="overlay-link" data-index="04"><span class="ov-num">04</span><span class="ov-text">Showcase</span></a></li>
+          <li><a href="#founder" class="overlay-link" data-index="05"><span class="ov-num">05</span><span class="ov-text">Founder</span></a></li>
+          <li><a href="#experience" class="overlay-link" data-index="06"><span class="ov-num">06</span><span class="ov-text">Promise</span></a></li>
+          <li><a href="#contact" class="overlay-link" data-index="07"><span class="ov-num">07</span><span class="ov-text">Order</span></a></li>
+        </ul>
+      </div>
+      <div class="nav-overlay-card">
+        <span class="mono-meta">DIRECT ORDERS &amp; INQUIRIES</span>
+        <a id="ov-email" href="mailto:hello@rbflower.in" class="ov-email">hello@rbflower.in</a>
+        <p id="ov-location" class="ov-meta">Gujarat, India · Custom Events &amp; Orders</p>
+        <p id="ov-coords" class="mono-meta ov-coords">+91 81288 02681</p>
+        <div class="ov-socials">
+          <a id="ov-instagram" href="https://www.instagram.com/raj__thesiya?bqrl=MWJwYTNqNHR1YTdobw==" target="_blank" rel="noopener noreferrer" class="btn-outline-sm">Instagram ↗</a>
+          <a id="ov-whatsapp" href="https://wa.me/918128802681" target="_blank" rel="noopener noreferrer" class="btn-outline-sm">WhatsApp ↗</a>
+          <a href="/admin" class="btn-outline-sm">Admin Panel</a>
+        </div>
+        <div class="ov-foot mono-meta" id="ov-booking">BOOKING 2026 / 2027 · RB FLOWER</div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- SECTION 01 — HERO / HOME -->
+    <section id="home" class="hero-section">
+      <div id="hero-orbit-stage" class="hero-orbit-stage" data-cursor="DRAG" aria-hidden="true">
+        <div id="hero-orbit-ring" class="hero-orbit-ring"></div>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge-row">
+          <span class="eyebrow-pill" id="hero-badge">BOOKING 2026 / 2027</span>
+          <span class="hero-slide-counter mono-meta" id="hero-slide-counter">01 / 06</span>
+        </div>
+        <h1 id="hero-heading" class="hero-title">CRAFTING FRESH BLOOMS INTO TIMELESS ART.</h1>
+        <p id="hero-desc" class="hero-desc">
+          Luxury wedding floral decor, handcrafted varmala garlands, bridal bouquets, and sculptural floral styling designed by Raj Thesiya.
+        </p>
+        <div class="hero-actions">
+          <a href="#showcase" class="btn-pill btn-primary" data-cursor="VIEW">
+            <span id="hero-cta-primary">EXPLORE SHOWCASE</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="#filmstrip" class="btn-pill btn-secondary" data-cursor="PLAY">
+            <span aria-hidden="true">▶</span>
+            <span id="hero-cta-secondary">FLORAL REEL</span>
+          </a>
+        </div>
+        <div class="hero-slide-caption">
+          <span id="hero-slide-title" class="mono-meta">COURTYARD ARCH · IVORY GARDEN ROSES</span>
+          <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Hero slides"></div>
+        </div>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <div class="hero-bottom-left mono-meta">
+          <span id="hero-location-label">GUJARAT, INDIA · CUSTOM EVENTS &amp; ORDERS</span>
+          <span class="hide-mobile"> · DRAG TO ORBIT 3D</span>
+        </div>
+        <a href="#studio" class="hero-scroll-link mono-meta" data-cursor="SCROLL">
+          <span>SCROLL TO EXPLORE</span>
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+        </a>
+        <div class="hero-bottom-right mono-meta hide-mobile">
+          FRESH BLOOMS · BESPOKE FLORISTRY
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 — ABOUT RB FLOWER -->
+    <section id="studio" class="section section-surface">
+      <div class="container">
+        <div class="studio-grid">
+          <div class="studio-copy reveal">
+            <span class="section-eyebrow" id="studio-index">02 / RB FLOWER · CRAFT &amp; PHILOSOPHY</span>
+            <h2 class="section-heading" id="studio-heading">EVERY PETAL, CHOSEN WITH INTENTION.</h2>
+            <div id="studio-paragraphs" class="editorial-copy"></div>
+            <div class="studio-note">
+              <span class="mono-meta">FRESH DAILY · RB FLOWER</span>
+              <p>Hand-picked seasonal flowers conditioned and styled with personal care for every order and wedding celebration.</p>
+            </div>
+          </div>
+
+          <div class="studio-collage reveal" id="studio-collage"></div>
+        </div>
+
+        <div class="stats-grid reveal" id="studio-stats"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — FLOWER COLLECTION -->
+    <section id="work" class="section section-canvas">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">03 / FLORAL ARCHIVE</span>
+            <h2 class="section-heading">CURATED BLOOMS.</h2>
+          </div>
+          <p class="section-subtitle">
+            Explore our signature floral designs by style and occasion — click any arrangement to inspect full view.
+          </p>
+        </div>
+
+        <div class="rangefinder-panel elevated-card reveal">
+          <div class="rangefinder-left">
+            <div class="rf-header mono-meta">
+              <span>FLORAL INDEX</span>
+              <span id="rf-count">06 DESIGNS</span>
+            </div>
+            <ul id="rangefinder-list" class="rf-list"></ul>
+            <a href="#contact" class="rf-cta" data-cursor="INQUIRE">Book custom flowers <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="rangefinder-right">
+            <button type="button" id="rf-preview-btn" class="rf-preview-wrap" data-cursor="VIEW" aria-label="Open featured floral design in lightbox">
+              <img id="rf-preview-img" src="/images/flower-arch.jpg" alt="Selected floral design" class="rf-preview-img" />
+              <div class="rf-preview-overlay">
+                <span class="mono-meta" id="rf-preview-meta">GARDEN ROSES · ORCHIDS</span>
+              </div>
+            </button>
+            <div class="rf-caption-row">
+              <div>
+                <h3 id="rf-preview-title" class="rf-title">IVORY GARDEN ARCH</h3>
+                <p id="rf-preview-caption" class="rf-caption"></p>
+              </div>
+              <span id="rf-preview-loc" class="mono-meta rf-loc"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bar reveal" id="category-filters" role="tablist" aria-label="Filter gallery by category"></div>
+        <div class="masonry-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — FLORAL REEL -->
+    <section id="filmstrip" class="section section-filmstrip">
+      <div class="container">
+        <div class="section-header section-header-compact reveal">
+          <div>
+            <span class="section-eyebrow">04 / FLORAL REEL</span>
+            <h2 class="section-heading">BLOOM ARCHIVE STRIP.</h2>
+          </div>
+          <div class="film-controls">
+            <span class="mono-meta hide-mobile">Drag or scroll · Click any bloom to expand</span>
+            <button type="button" id="reel-prev" class="icon-pill" aria-label="Previous floral frame" data-cursor="PREV">←</button>
+            <button type="button" id="reel-next" class="icon-pill" aria-label="Next floral frame" data-cursor="NEXT">→</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filmstrip-stage" id="filmstrip-stage" data-cursor="DRAG">
+        <div class="film-rail">
+          <div class="sprocket-row" aria-hidden="true"></div>
+          <div class="filmstrip-track" id="filmstrip-track"></div>
+          <div class="sprocket-row" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="filmstrip-readout">
+          <div class="film-readout-left">
+            <span class="mono-meta" id="reel-counter">01 / 12</span>
+            <span class="film-sep" aria-hidden="true">·</span>
+            <span id="reel-title" class="reel-title">IVORY GARDEN ARCH</span>
+          </div>
+          <div class="mono-meta" id="reel-exif">GARDEN ROSES · ORCHIDS · EUCALYPTUS</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05 — STUDIO SHOWCASE -->
+    <section id="showcase" class="section section-canvas">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">05 / SIGNATURE SHOWCASE</span>
+            <h2 class="section-heading">DECOR &amp; FLORAL INSTALLATIONS.</h2>
+          </div>
+          <div class="tab-bar" id="showcase-tabs" role="tablist" aria-label="Showcase type filter">
+            <button type="button" class="tab-pill active" data-type="all" role="tab" aria-selected="true" data-cursor="FILTER">All Works</button>
+            <button type="button" class="tab-pill" data-type="photography" role="tab" aria-selected="false" data-cursor="FILTER">Collections</button>
+            <button type="button" class="tab-pill" data-type="film" role="tab" aria-selected="false" data-cursor="FILTER">Reels</button>
+          </div>
+        </div>
+
+        <div id="showcase-featured" class="reveal"></div>
+        <div id="showcase-grid" class="showcase-grid reveal"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 — INTERACTIVE MOOD TABLE -->
+    <section id="playground" class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">06 / FLORAL MOOD BOARD</span>
+            <h2 class="section-heading">DRAG. ARRANGE. CURATE.</h2>
+            <p class="section-subtitle">
+              Our flower design table, interactive on screen. Move and overlap blooms to preview your event mood board.
+            </p>
+          </div>
+          <div class="table-actions">
+            <button type="button" id="scatter-btn" class="btn-pill btn-secondary btn-sm" data-cursor="SCATTER">Scatter Prints</button>
+            <button type="button" id="reset-table-btn" class="btn-pill btn-primary btn-sm" data-cursor="RESET">Reset</button>
+          </div>
+        </div>
+
+        <div class="light-table reveal" id="light-table" aria-label="Interactive floral mood board table">
+          <div class="light-table-label mono-meta">
+            FLORAL MOOD TABLE · DRAG PRINTS WITH INERTIA
+          </div>
+          <div id="print-layer" class="print-layer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 — FOUNDER (RAJ THESIYA) -->
+    <section id="founder" class="section section-canvas">
+      <div class="container">
+        <div class="section-header section-header-compact reveal">
+          <span class="section-eyebrow" id="founder-index">07 / FOUNDER &amp; FLORAL DIRECTOR</span>
+          <span class="mono-meta">RB FLOWER · RAJ THESIYA</span>
+        </div>
+
+        <div class="founder-grid">
+          <div class="founder-portrait-card elevated-card reveal">
+            <div class="founder-img-wrap">
+              <img id="founder-portrait" src="/images/founder-raj.svg" alt="Raj Thesiya — Founder of RB Flower" loading="lazy" />
+            </div>
+            <div class="founder-card-meta">
+              <div>
+                <div id="founder-card-name" class="founder-card-name">Raj Thesiya</div>
+                <div id="founder-card-role" class="founder-card-role">Founder · RB Flower</div>
+              </div>
+              <span id="founder-card-city" class="mono-meta">RB FLOWER</span>
+            </div>
+          </div>
+
+          <div class="founder-details reveal">
+            <span class="mono-meta" id="founder-label">FOUNDER OF RB FLOWER</span>
+            <h2 class="section-heading" id="founder-heading">RAJ THESIYA.</h2>
+            <div id="founder-bio" class="editorial-copy"></div>
+
+            <div class="founder-stats" id="founder-stats"></div>
+
+            <div class="services-block">
+              <span class="mono-meta services-heading" id="services-title">FLORAL SERVICES &amp; SPECIALTIES</span>
+              <div class="services-grid" id="founder-services"></div>
+            </div>
+
+            <div class="connect-block">
+              <span class="mono-meta">CONNECT DIRECTLY</span>
+              <div class="connect-links" id="founder-connect"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08 — PROCESS -->
+    <section id="process" class="section section-canvas section-border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow" id="process-index">08 / HOW WE WORK</span>
+            <h2 class="section-heading" id="process-heading">FIVE STAGES. FRESH EVERY TIME.</h2>
+          </div>
+          <p class="section-subtitle" id="process-subtitle">
+            Simple, transparent floral curation from your first WhatsApp message to final placement.
+          </p>
+        </div>
+
+        <div class="process-list" id="process-list"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 09 — PROMISE -->
+    <section id="experience" class="experience-section">
+      <img id="experience-bg" src="/images/flower-reception.jpg" alt="Candlelit floral wedding reception table" class="experience-bg" loading="lazy" />
+      <div class="experience-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="experience-card reveal">
+          <span class="mono-meta experience-eyebrow" id="experience-index">— 09 / THE RB FLOWER PROMISE —</span>
+          <h2 class="experience-heading" id="experience-heading">FRESH FRAGRANCE. TIMELESS BEAUTY.</h2>
+          <p class="experience-desc" id="experience-desc">
+            From a single thoughtful bouquet to full multi-day wedding florals, RB Flower brings personal care and refined floral artistry to every order.
+          </p>
+          <a href="#contact" class="btn-pill btn-primary" data-cursor="INQUIRE">
+            <span id="experience-cta">BOOK ON WHATSAPP</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10 — CLIENT REFLECTIONS -->
+    <section id="testimonials" class="section section-surface">
+      <div class="container">
+        <div class="section-header section-header-compact reveal">
+          <div>
+            <span class="section-eyebrow">10 / CLIENT REFLECTIONS</span>
+            <h2 class="section-heading">WORDS FROM OUR CLIENTS.</h2>
+          </div>
+          <span id="testimonial-sample-badge" class="sample-pill mono-meta">SAMPLE CONTENT · REPLACE IN ADMIN</span>
+        </div>
+
+        <div class="testimonial-card elevated-card reveal" id="testimonial-card">
+          <div class="testimonial-media">
+            <img id="testi-img" src="/images/flower-mandap.jpg" alt="Client floral setup" loading="lazy" />
+          </div>
+          <div class="testimonial-body">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <blockquote id="testi-quote" class="testi-quote"></blockquote>
+            <div class="testi-footer">
+              <div>
+                <div id="testi-name" class="testi-name"></div>
+                <div id="testi-meta" class="mono-meta testi-meta"></div>
+              </div>
+              <div class="testi-controls">
+                <span id="testi-counter" class="mono-meta">01 / 03</span>
+                <button type="button" id="testi-prev" class="icon-pill" aria-label="Previous testimonial" data-cursor="PREV">←</button>
+                <button type="button" id="testi-next" class="icon-pill" aria-label="Next testimonial" data-cursor="NEXT">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 11 — INQUIRIES / ORDER -->
+    <section id="contact" class="section section-canvas">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="section-eyebrow">11 / ORDERS &amp; INQUIRIES</span>
+            <h2 class="section-heading">LET'S BLOOM SOMETHING BEAUTIFUL.</h2>
+            <p class="editorial-lead">
+              Order custom bouquets, wedding varmalas, car decor, or full mandap florals. Message directly on WhatsApp or send your event details below.
+            </p>
+            <div class="contact-channels" id="contact-channels"></div>
+          </div>
+
+          <div class="contact-form-card elevated-card reveal">
+            <form id="inquiry-form" novalidate>
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="inq-name">Full Name <span class="req">*</span></label>
+                  <input type="text" id="inq-name" name="fullName" placeholder="Your full name" required />
+                  <span class="field-error" id="err-name"></span>
+                </div>
+                <div class="form-field">
+                  <label for="inq-email">Email Address <span class="req">*</span></label>
+                  <input type="email" id="inq-email" name="email" placeholder="you@example.com" required />
+                  <span class="field-error" id="err-email"></span>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="inq-phone">Phone / WhatsApp</label>
+                  <input type="tel" id="inq-phone" name="phone" placeholder="+91 81288 02681" />
+                </div>
+                <div class="form-field">
+                  <label for="inq-date">Event / Delivery Date</label>
+                  <input type="date" id="inq-date" name="eventDate" />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="inq-type">Order / Decor Type</label>
+                <select id="inq-type" name="commissionType">
+                  <option value="Wedding Florals">Wedding Florals</option>
+                  <option value="Mandap & Stage">Mandap &amp; Stage</option>
+                  <option value="Bridal Bouquets">Bridal Bouquets</option>
+                  <option value="Varmala & Garlands">Varmala &amp; Garlands</option>
+                  <option value="Car & Entry Decor">Car &amp; Entry Decor</option>
+                  <option value="Table Styling">Table Styling</option>
+                  <option value="Festive & Marigold">Festive &amp; Marigold</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="inq-story">Share Your Floral Requirements <span class="req">*</span></label>
+                <textarea id="inq-story" name="message" rows="4" placeholder="Event venue, favorite flowers, color theme, quantity or budget..." required></textarea>
+                <span class="field-error" id="err-message"></span>
+              </div>
+
+              <button type="submit" id="inq-submit" class="btn-pill btn-primary btn-block" data-cursor="SEND">
+                <span>SEND ON WHATSAPP</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+              <p class="form-hint mono-meta">SAVED TO RB FLOWER INBOX &amp; WHATSAPP READY</p>
+
+              <div id="inq-feedback" class="form-feedback" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 12 — FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <span class="eyebrow-pill" id="footer-booking">BOOKING 2026 / 2027</span>
+          <div class="brand-lockup brand-lockup-footer">
+            <img src="/images/rb-logo.svg" alt="RB Flower" class="rb-logo-img rb-logo-img-footer" />
+            <div>
+              <div class="brand-monogram">RB FLOWER</div>
+              <div class="brand-word">BY RAJ THESIYA</div>
+            </div>
+          </div>
+          <p id="footer-note" class="footer-desc">
+            Bespoke floral installations, handcrafted varmala garlands, bridal bouquets, and wedding decor curated with fresh blooms.
+          </p>
+        </div>
+        <button type="button" id="back-to-top" class="btn-pill btn-secondary btn-sm" data-cursor="TOP">
+          <span>Back to Top</span>
+          <span aria-hidden="true">↑</span>
+        </button>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-heading mono-meta">NAVIGATION</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#studio">About RB Flower</a></li>
+            <li><a href="#work">Floral Archive</a></li>
+            <li><a href="#showcase">Showcase</a></li>
+            <li><a href="#founder">Founder</a></li>
+            <li><a href="#experience">Promise</a></li>
+            <li><a href="#contact">Order / Inquiry</a></li>
+            <li><a href="/admin" class="footer-admin-link">Admin Panel ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading mono-meta">DIRECT CONTACT</h3>
+          <ul class="footer-links" id="footer-contact"></ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading mono-meta">CHANNELS</h3>
+          <ul class="footer-links" id="footer-channels"></ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading mono-meta">SIGNATURE BLOOMS</h3>
+          <ul class="footer-links mono-meta footer-film-list">
+            <li>IVORY GARDEN ROSES</li>
+            <li>FRESH MOGRA &amp; JASMINE</li>
+            <li>ORCHIDS &amp; PEONIES</li>
+            <li>MARIGOLD &amp; LOTUS</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-map-card elevated-card">
+        <div class="footer-map-copy">
+          <span class="mono-meta">VISIT RB FLOWER</span>
+          <h3 id="footer-studio-loc">Gujarat, India · Custom Events &amp; Orders</h3>
+          <p class="mono-meta" id="footer-coords">Update city &amp; Maps link in Admin Panel</p>
+          <a id="footer-maps-link" href="https://maps.google.com/?q=Gujarat,India" target="_blank" rel="noopener noreferrer" class="btn-outline-sm">
+            Open in Google Maps ↗
+          </a>
+        </div>
+        <div class="footer-map-embed">
+          <iframe
+            id="footer-maps-iframe"
+            title="RB Flower Location Map"
+            src="https://maps.google.com/maps?q=Gujarat,India&z=7&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="footer-bottom mono-meta">
+        <span>© <span id="copyright-year">2026</span> RB FLOWER. ALL RIGHTS RESERVED.</span>
+        <span>CRAFTED BY RAJ THESIYA</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Gallery Lightbox -->
+  <div id="lightbox" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Floral Lightbox" hidden>
+    <div class="lightbox-shell">
+      <div class="lightbox-top">
+        <span class="mono-meta" id="lb-counter">01 / 06</span>
+        <button type="button" id="lb-close" class="icon-pill" aria-label="Close lightbox" data-cursor="CLOSE">✕</button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" id="lb-prev" class="icon-pill lb-nav" aria-label="Previous photo" data-cursor="PREV">←</button>
+        <img id="lb-img" src="" alt="" class="lightbox-img" />
+        <button type="button" id="lb-next" class="icon-pill lb-nav" aria-label="Next photo" data-cursor="NEXT">→</button>
+      </div>
+      <div class="lightbox-caption">
+        <div>
+          <h3 id="lb-title" class="lb-title"></h3>
+          <p id="lb-desc" class="lb-desc"></p>
+        </div>
+        <div class="lb-meta-right">
+          <span id="lb-location" class="mono-meta"></span>
+          <span id="lb-exif" class="mono-meta"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Showcase Modal -->
+  <div id="film-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Floral Showcase Preview" hidden>
+    <div class="film-modal-card elevated-card">
+      <div class="film-modal-top">
+        <div>
+          <span class="mono-meta" id="fm-eyebrow">FLORAL PREVIEW</span>
+          <h3 id="fm-title" class="fm-title"></h3>
+        </div>
+        <button type="button" id="fm-close" class="icon-pill" aria-label="Close modal" data-cursor="CLOSE">✕</button>
+      </div>
+      <div class="film-modal-viewport" id="fm-viewport"></div>
+      <div class="film-modal-bottom">
+        <p id="fm-desc" class="fm-desc"></p>
+        <span class="mono-meta" id="fm-meta"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+node_modules/
+data/admin.json
+data/sessions.json
+data/inquiries.json
+uploads/*
+!uploads/.gitkeep
+.env
+.env.*
+*.log
+.DS_Store

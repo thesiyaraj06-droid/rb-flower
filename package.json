@@ -1,0 +1,17 @@
+{
+  "name": "the-mb-studio",
+  "version": "1.0.0",
+  "description": "The MB Studio — Luxury Wedding Photography & Cinematic Films Portfolio with Secure Admin Panel",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
