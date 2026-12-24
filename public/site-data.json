@@ -1,34 +1,34 @@
 {
   "brand": {
     "name": "RB FLOWER",
-    "fullName": "RB Flower",
+    "fullName": "RB Flower (Patel Flower Junagadh)",
     "logo": "/images/rb-logo.svg",
-    "tagline": "Luxury Floral Design, Fresh Bouquets & Wedding Decor",
-    "bookingLabel": "Booking 2026 / 2027",
-    "filmCode": "RB FLOWER · FRESH DAILY",
-    "footerNote": "Bespoke floral installations, handcrafted varmala garlands, bridal bouquets, and wedding decor curated with fresh blooms."
+    "tagline": "Patel Flower Junagadh — Fresh Bouquets, Varmalas & Wedding Floral Decor",
+    "bookingLabel": "Booking 2026 / 2027 · Junagadh",
+    "filmCode": "RB FLOWER · JUNAGADH",
+    "footerNote": "RB Flower (Patel Flower Junagadh) — bespoke wedding floral decor, handcrafted mogra varmalas, bridal bouquets, and fresh daily flowers in Junagadh, Gujarat."
   },
   "contact": {
     "phone": "+91 81288 02681",
     "whatsappNumber": "918128802681",
-    "whatsappPrefill": "Hello RB Flower, I would love to inquire about flowers or decor for my event.",
+    "whatsappPrefill": "Hello RB Flower (Patel Flower Junagadh), I would love to inquire about flowers or decor for my event.",
     "email": "hello@rbflower.in",
     "instagramHandle": "@raj__thesiya",
     "instagramUrl": "https://www.instagram.com/raj__thesiya?bqrl=MWJwYTNqNHR1YTdobw==",
-    "location": "Gujarat, India · Custom Events & Orders",
-    "shortLocation": "Gujarat, India",
-    "coordinates": "Update city & Maps link in Admin Panel",
-    "mapsUrl": "https://maps.google.com/?q=Gujarat,India",
-    "mapsEmbedUrl": "https://maps.google.com/maps?q=Gujarat,India&z=7&output=embed"
+    "location": "Junagadh, Gujarat · Fresh Flowers & Wedding Decor",
+    "shortLocation": "Junagadh, Gujarat",
+    "coordinates": "21.5222° N, 70.4579° E · Junagadh",
+    "mapsUrl": "https://maps.google.com/?q=Junagadh,Gujarat,India",
+    "mapsEmbedUrl": "https://maps.google.com/maps?q=Junagadh,Gujarat,India&z=13&output=embed"
   },
   "hero": {
-    "badge": "BOOKING 2026 / 2027",
+    "badge": "PATEL FLOWER JUNAGADH · RB FLOWER",
     "heading": "CRAFTING FRESH BLOOMS INTO TIMELESS ART.",
-    "description": "Luxury wedding floral decor, handcrafted varmala garlands, bridal bouquets, and sculptural floral styling designed by Raj Thesiya.",
+    "description": "RB Flower (Patel Flower Junagadh) — Luxury wedding floral decor, handcrafted mogra varmalas, bridal bouquets, and fresh daily flowers in Junagadh, Gujarat by Raj Thesiya.",
     "primaryCta": "EXPLORE SHOWCASE",
     "secondaryCta": "FLORAL REEL",
     "orbitHint": "DRAG TO ORBIT 3D",
-    "metaRight": "FRESH BLOOMS · BESPOKE FLORISTRY",
+    "metaRight": "FLOWER JUNAGADH · FRESH DAILY",
     "slides": [
       {
         "id": "s1",
@@ -54,7 +54,7 @@
       {
         "id": "s4",
         "title": "Floral Mandap",
-        "subtitle": "Heritage Courtyard",
+        "subtitle": "Junagadh Weddings",
         "image": "/images/flower-mandap.jpg",
         "meta": "04 / 06 · MANDAP"
       },
@@ -68,23 +68,23 @@
       {
         "id": "s6",
         "title": "Design Table",
-        "subtitle": "RB Flower Studio",
+        "subtitle": "RB Flower Junagadh",
         "image": "/images/flower-studio.jpg",
         "meta": "06 / 06 · STUDIO"
       }
     ]
   },
   "studio": {
-    "index": "02 / RB FLOWER · CRAFT & PHILOSOPHY",
+    "index": "02 / RB FLOWER · PATEL FLOWER JUNAGADH",
     "heading": "EVERY PETAL, CHOSEN WITH INTENTION.",
     "paragraphs": [
-      "At RB Flower, flowers are more than decoration — they set the fragrance, softness, and soul of a celebration. From early-morning market selection to final courtyard placement, every stem is conditioned and styled by hand.",
-      "Whether designing a grand ivory wedding mandap, weaving heirloom mogra varmalas, dressing a classic wedding car, or wrapping a minimalist gift bouquet, our focus stays on fresh quality, harmonious tones, and effortless elegance."
+      "At RB Flower (Patel Flower Junagadh), flowers are more than decoration — they set the fragrance, softness, and soul of every celebration across Junagadh and Saurashtra. From early-morning market selection to final courtyard placement, every stem is conditioned and styled by hand.",
+      "Whether designing a grand ivory wedding mandap, weaving heirloom mogra varmalas, dressing a classic wedding car, or wrapping a minimalist gift bouquet in Junagadh, our focus stays on fresh quality, harmonious tones, and effortless elegance."
     ],
     "collage": [
       {
         "image": "/images/flower-studio.jpg",
-        "caption": "Fig. 01 — Daylight Workbench · RB Flower Studio"
+        "caption": "Fig. 01 — Daylight Workbench · RB Flower Junagadh"
       },
       {
         "image": "/images/flower-peonies.jpg",
@@ -99,7 +99,7 @@
       {
         "value": "100%",
         "label": "Fresh Daily Blooms",
-        "sub": "Hand-picked stems"
+        "sub": "Hand-picked in Junagadh"
       },
       {
         "value": "350+",
@@ -113,7 +113,7 @@
       },
       {
         "value": "RB",
-        "label": "Signature Craft",
+        "label": "Patel Flower",
         "sub": "Curated by Raj Thesiya"
       }
     ]
