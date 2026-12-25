@@ -44,7 +44,7 @@ function getAdmin() {
       const { salt, hash } = hashPassword(process.env.ADMIN_PASSWORD);
       const admin = {
         email: String(process.env.ADMIN_EMAIL).trim().toLowerCase(),
-        name: process.env.ADMIN_NAME || 'Studio Admin',
+        name: process.env.ADMIN_NAME || 'RB Flower Admin',
         salt,
         hash,
         createdAt: new Date().toISOString()
@@ -65,7 +65,7 @@ function setAdmin({ email, name, password }) {
   const { salt, hash } = hashPassword(password);
   const admin = {
     email: String(email).trim().toLowerCase(),
-    name: String(name || 'Studio Admin').trim().slice(0, 80),
+    name: String(name || 'RB Flower Admin').trim().slice(0, 80),
     salt,
     hash,
     updatedAt: new Date().toISOString()

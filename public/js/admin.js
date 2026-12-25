@@ -51,13 +51,13 @@
     $('#login-form').hidden = mode !== 'login';
 
     if (mode === 'setup') {
-      $('#auth-badge').textContent = 'FIRST-RUN STUDIO SETUP';
+      $('#auth-badge').textContent = 'FIRST-RUN RB FLOWER SETUP';
       $('#auth-title').textContent = 'Create Admin Account';
-      $('#auth-subtitle').textContent = 'No admin account exists yet. Create your secure studio credentials once — setup permanently locks after saving.';
+      $('#auth-subtitle').textContent = 'No admin account exists yet. Create your secure RB Flower admin account once — setup permanently locks after saving.';
     } else {
       $('#auth-badge').textContent = '🔒 PROTECTED ACCESS';
-      $('#auth-title').textContent = 'Studio Admin Sign In';
-      $('#auth-subtitle').textContent = 'Sign in with your studio account to manage galleries, wedding films, testimonials, inquiries, and website content.';
+      $('#auth-title').textContent = 'RB Flower Admin Sign In';
+      $('#auth-subtitle').textContent = 'Sign in to manage RB Flower (Patel Flower Junagadh) photos, bouquets, decor showcase, reviews, orders, and website content.';
     }
   }
 
@@ -146,9 +146,9 @@
       const ct = res.headers.get('content-type') || '';
       if (!res.ok || !ct.includes('application/json')) {
         $('#auth-loading').hidden = true;
-        $('#auth-badge').textContent = 'STATIC NETLIFY HOSTING';
-        $('#auth-title').textContent = 'Admin Panel Needs Backend Server';
-        $('#auth-subtitle').innerHTML = 'On static Netlify hosting, replace flower photos directly inside <code>public/images/</code> or edit <code>public/site-data.json</code> and redeploy. To use live browser uploads &amp; password-protected login, run the included Node.js server (<code>npm start</code>).';
+        $('#auth-badge').textContent = 'STATIC HOSTING';
+        $('#auth-title').textContent = 'RB Flower Admin Panel Needs Backend';
+        $('#auth-subtitle').innerHTML = 'On GitHub Pages / Netlify static hosting, live browser login &amp; uploads are disabled for security. Replace flower photos directly inside <code>images/</code> or edit <code>site-data.json</code> on GitHub, OR run the included Node.js backend (<code>npm start</code>) for full password-protected RB Flower Admin.';
         return;
       }
       const status = await res.json();
@@ -202,11 +202,11 @@
   function renderView() {
     const titles = {
       overview: 'Dashboard Overview',
-      gallery: 'Gallery & Uploads',
+      gallery: 'Flowers & Uploads',
       categories: 'Manage Categories',
-      showcase: 'Films & Studio Showcase',
-      testimonials: 'Client Testimonials',
-      inquiries: 'Booking Inquiries',
+      showcase: 'Decor Showcase & Reels',
+      testimonials: 'Client Reviews',
+      inquiries: 'Orders & Inquiries',
       content: 'Website Content',
       settings: 'Contact & Security'
     };
@@ -231,10 +231,10 @@
     const films = d.showcase.filter((s) => s.type === 'film').length;
     root.innerHTML = `
       <div class="kpi-grid">
-        <div class="kpi-card"><span class="mono-meta">Photographs</span><div class="kpi-val">${d.photos.length}</div></div>
+        <div class="kpi-card"><span class="mono-meta">Flower Photos</span><div class="kpi-val">${d.photos.length}</div></div>
         <div class="kpi-card"><span class="mono-meta">Categories</span><div class="kpi-val">${d.categories.length}</div></div>
-        <div class="kpi-card"><span class="mono-meta">Wedding Films</span><div class="kpi-val">${films}</div></div>
-        <div class="kpi-card"><span class="mono-meta">Testimonials</span><div class="kpi-val">${d.testimonials.length}</div></div>
+        <div class="kpi-card"><span class="mono-meta">Decor Reels</span><div class="kpi-val">${films}</div></div>
+        <div class="kpi-card"><span class="mono-meta">Client Reviews</span><div class="kpi-val">${d.testimonials.length}</div></div>
         <div class="kpi-card"><span class="mono-meta">Total Inquiries</span><div class="kpi-val">${d.inquiries.length}</div></div>
         <div class="kpi-card"><span class="mono-meta">New Inquiries</span><div class="kpi-val" style="color:var(--safelight)">${newInq}</div></div>
       </div>
@@ -244,8 +244,8 @@
           <h3>Quick Actions</h3>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:10px;">
-          <button type="button" class="btn-dark" id="qa-add-photo">+ Upload Photograph</button>
-          <button type="button" class="btn-outline" id="qa-add-film">+ Add Film / Showcase</button>
+          <button type="button" class="btn-dark" id="qa-add-photo">+ Upload Flower Photo</button>
+          <button type="button" class="btn-outline" id="qa-add-film">+ Add Decor / Reel</button>
           <button type="button" class="btn-outline" id="qa-inquiries">View Inquiries</button>
           <a href="/" target="_blank" class="btn-outline">Preview Live Website ↗</a>
         </div>
@@ -253,12 +253,12 @@
 
       <div class="panel-card">
         <div class="panel-head">
-          <h3>Recent Booking Inquiries</h3>
+          <h3>Recent Orders & Inquiries</h3>
           <button type="button" class="btn-outline btn-sm" id="qa-all-inq">Manage All</button>
         </div>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>Name</th><th>Commission</th><th>Event Date</th><th>Status</th><th>Received</th></tr></thead>
+            <thead><tr><th>Name</th><th>Order Type</th><th>Event Date</th><th>Status</th><th>Received</th></tr></thead>
             <tbody>
               ${d.inquiries.slice(0, 5).map((i) => `
                 <tr>
@@ -296,13 +296,13 @@
         <div class="panel-head">
           <div>
             <h3>Gallery (${filtered.length} shown)</h3>
-            <span class="mono-meta">Upload images or edit captions, categories, rangefinder &amp; print table placements</span>
+            <span class="mono-meta">Upload flower photos or edit titles, categories, featured index &amp; mood board placements</span>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
             <select id="gal-filter" style="padding:8px 12px;border-radius:999px;border:1px solid var(--hairline);background:var(--canvas);">
               ${cats.map((c) => `<option value="${esc(c)}" ${c === state.galleryFilter ? 'selected' : ''}>${esc(c)}</option>`).join('')}
             </select>
-            <button type="button" class="btn-dark" id="btn-new-photo">+ Add Photograph</button>
+            <button type="button" class="btn-dark" id="btn-new-photo">+ Add Flower Photo</button>
           </div>
         </div>
         <div class="media-grid">
@@ -314,8 +314,8 @@
                 <span class="mono-meta">${esc(p.frameCode)} · ${esc(p.location)}</span>
                 <div class="media-tags">
                   ${(p.categories || []).map((c) => `<span class="tag-chip">${esc(c)}</span>`).join('')}
-                  ${p.inRangefinder ? '<span class="tag-chip">Rangefinder</span>' : ''}
-                  ${p.inPrintTable ? '<span class="tag-chip">Print Table</span>' : ''}
+                  ${p.inRangefinder ? '<span class="tag-chip">Featured Index</span>' : ''}
+                  ${p.inPrintTable ? '<span class="tag-chip">Mood Board</span>' : ''}
                 </div>
                 <div class="card-actions">
                   <button type="button" class="btn-outline btn-sm" data-edit-photo="${esc(p.id)}">Edit</button>
@@ -334,12 +334,12 @@
     });
     $$('[data-del-photo]', root).forEach((b) => {
       b.onclick = async () => {
-        if (!confirm('Delete this photograph permanently?')) return;
+        if (!confirm('Delete this flower photo permanently?')) return;
         try {
           await api(`/api/admin/photos/${b.dataset.delPhoto}`, { method: 'DELETE' });
           await refreshData();
           renderGallery(root);
-          toast('Photograph deleted');
+          toast('Flower photo deleted');
         } catch (ex) { toast(ex.message, true); }
       };
     });
@@ -348,7 +348,7 @@
   function openPhotoModal(photo) {
     const isEdit = Boolean(photo);
     const cats = state.data.categories;
-    openModal(isEdit ? 'Edit Photograph' : 'Add New Photograph', `
+    openModal(isEdit ? 'Edit Flower Photo' : 'Add New Flower Photo', `
       <form id="photo-form">
         <div class="field">
           <label>Upload Image File (JPG/PNG/WebP/AVIF, max 10MB)</label>
@@ -364,7 +364,7 @@
           <div class="field"><label>Location</label><input id="ph-loc" value="${esc(photo?.location || '')}" placeholder="Udaipur, Rajasthan" /></div>
         </div>
         <div class="grid-2">
-          <div class="field"><label>EXIF Metadata</label><input id="ph-exif" value="${esc(photo?.exif || 'ISO 400 · F/2.8 · 1/500 · 50MM')}" /></div>
+          <div class="field"><label>Flower Details / Tags</label><input id="ph-exif" value="${esc(photo?.exif || 'GARDEN ROSES · MOGRA · FRESH')}" /></div>
           <div class="field"><label>Frame Code / Year / Aspect</label>
             <div style="display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;">
               <input id="ph-frame" value="${esc(photo?.frameCode || '')}" placeholder="36A" />
@@ -392,12 +392,12 @@
         <div class="field">
           <label>Section Placements</label>
           <div class="checkbox-group">
-            <label class="checkbox-pill"><input type="checkbox" id="ph-rf" ${photo?.inRangefinder ? 'checked' : ''} /> Rangefinder Index</label>
-            <label class="checkbox-pill"><input type="checkbox" id="ph-reel" ${photo?.inFilmstrip !== false ? 'checked' : ''} /> 35mm Film Reel</label>
-            <label class="checkbox-pill"><input type="checkbox" id="ph-table" ${photo?.inPrintTable ? 'checked' : ''} /> Print Table</label>
+            <label class="checkbox-pill"><input type="checkbox" id="ph-rf" ${photo?.inRangefinder ? 'checked' : ''} /> Floral Index</label>
+            <label class="checkbox-pill"><input type="checkbox" id="ph-reel" ${photo?.inFilmstrip !== false ? 'checked' : ''} /> Floral Reel</label>
+            <label class="checkbox-pill"><input type="checkbox" id="ph-table" ${photo?.inPrintTable ? 'checked' : ''} /> Mood Board</label>
           </div>
         </div>
-        <button type="submit" class="btn-dark btn-full">${isEdit ? 'Save Changes' : 'Add Photograph'}</button>
+        <button type="submit" class="btn-dark btn-full">${isEdit ? 'Save Changes' : 'Add Flower Photo'}</button>
       </form>
     `);
 
@@ -439,7 +439,7 @@
         closeModal();
         await refreshData();
         renderView();
-        toast(isEdit ? 'Photograph updated' : 'Photograph added');
+        toast(isEdit ? 'Flower photo updated' : 'Flower photo added');
       } catch (ex) { toast(ex.message, true); }
     };
   }
@@ -522,10 +522,10 @@
       <div class="panel-card">
         <div class="panel-head">
           <div>
-            <h3>Films &amp; Studio Showcase (${items.length})</h3>
-            <span class="mono-meta">Attach MP4, YouTube, or Vimeo URLs to stream real wedding films</span>
+            <h3>Decor Showcase &amp; Reels (${items.length})</h3>
+            <span class="mono-meta">Manage floral decor collections and attach MP4, YouTube, or Vimeo reel URLs</span>
           </div>
-          <button type="button" class="btn-dark" id="btn-new-sc">+ Add Project / Film</button>
+          <button type="button" class="btn-dark" id="btn-new-sc">+ Add Decor / Reel</button>
         </div>
         <div class="media-grid">
           ${items.map((s) => `
@@ -564,13 +564,13 @@
 
   function openShowcaseModal(item) {
     const isEdit = Boolean(item);
-    openModal(isEdit ? 'Edit Showcase Item' : 'Add Film / Photography Series', `
+    openModal(isEdit ? 'Edit Showcase Item' : 'Add Floral Decor / Reel', `
       <form id="sc-form">
         <div class="grid-2">
           <div class="field"><label>Type</label>
             <select id="sc-type">
-              <option value="film" ${item?.type === 'film' ? 'selected' : ''}>Wedding Film</option>
-              <option value="photography" ${item?.type === 'photography' ? 'selected' : ''}>Photography Series</option>
+              <option value="film" ${item?.type === 'film' ? 'selected' : ''}>Decor Reel</option>
+              <option value="photography" ${item?.type === 'photography' ? 'selected' : ''}>Floral Collection</option>
             </select>
           </div>
           <div class="field"><label>Year</label><input id="sc-year" value="${esc(item?.year || '2026')}" /></div>
@@ -578,7 +578,7 @@
         <div class="field"><label>Title</label><input id="sc-title" required value="${esc(item?.title || '')}" /></div>
         <div class="grid-2">
           <div class="field"><label>Location</label><input id="sc-loc" value="${esc(item?.location || '')}" /></div>
-          <div class="field"><label>Duration (for Films) / Frames</label>
+          <div class="field"><label>Duration (for Reels) / Tag</label>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
               <input id="sc-duration" placeholder="04:28" value="${esc(item?.duration || '')}" />
               <input id="sc-frames" placeholder="24 frames" value="${esc(item?.frames || '')}" />
@@ -628,7 +628,7 @@
     };
   }
 
-  // ---------- 5. Testimonials ----------
+  // ---------- 5. Client Reviews ----------
   function renderTestimonials(root) {
     const list = state.data.testimonials;
     root.innerHTML = `
@@ -673,7 +673,7 @@
           <div class="field"><label>Client Name</label><input id="t-name" required value="${esc(t?.name || '')}" /></div>
           <div class="field"><label>Location</label><input id="t-loc" value="${esc(t?.location || '')}" /></div>
         </div>
-        <div class="field"><label>Category</label><input id="t-cat" value="${esc(t?.category || 'Wedding Photography')}" /></div>
+        <div class="field"><label>Category</label><input id="t-cat" value="${esc(t?.category || 'Wedding Florals')}" /></div>
         <div class="field"><label>Client Photo URL</label><input id="t-img" value="${esc(t?.image || '/images/flower-bouquet.jpg')}" /></div>
         <div class="field"><label>Review Text</label><textarea id="t-quote" rows="4" required>${esc(t?.quote || '')}</textarea></div>
         <div class="field"><label class="checkbox-pill"><input type="checkbox" id="t-ph" ${t?.isPlaceholder ? 'checked' : ''} /> Mark as Sample / Placeholder</label></div>
@@ -707,7 +707,7 @@
     root.innerHTML = `
       <div class="panel-card">
         <div class="panel-head">
-          <h3>Booking Inquiries (${filtered.length})</h3>
+          <h3>Orders & Inquiries (${filtered.length})</h3>
           <select id="inq-filter" style="padding:8px 12px;border-radius:999px;border:1px solid var(--hairline);background:var(--canvas);">
             ${['All', 'New', 'Contacted', 'Booked', 'Archived'].map((s) => `<option ${s === state.inquiryFilter ? 'selected' : ''}>${s}</option>`).join('')}
           </select>
@@ -783,7 +783,7 @@
           <div class="field"><label>Hero Description</label><textarea id="c-hero-desc" rows="2">${esc(d.hero.description)}</textarea></div>
         </div>
         <div class="panel-card">
-          <div class="panel-head"><h3>The Studio</h3></div>
+          <div class="panel-head"><h3>About RB Flower</h3></div>
           <div class="field"><label>Heading</label><input id="c-studio-head" value="${esc(d.studio.heading)}" /></div>
           <div class="field"><label>Paragraph 1</label><textarea id="c-studio-p1" rows="3">${esc(d.studio.paragraphs[0] || '')}</textarea></div>
           <div class="field"><label>Paragraph 2</label><textarea id="c-studio-p2" rows="3">${esc(d.studio.paragraphs[1] || '')}</textarea></div>
@@ -831,7 +831,7 @@
       <form id="contact-form" class="panel-card">
         <div class="panel-head"><h3>Brand &amp; Contact Details</h3></div>
         <div class="grid-2">
-          <div class="field"><label>Studio Name</label><input id="s-bname" value="${esc(b.fullName)}" /></div>
+          <div class="field"><label>Shop / Brand Name</label><input id="s-bname" value="${esc(b.fullName)}" /></div>
           <div class="field"><label>Booking Label</label><input id="s-booking" value="${esc(b.bookingLabel)}" /></div>
           <div class="field"><label>Phone Display</label><input id="s-phone" value="${esc(c.phone)}" /></div>
           <div class="field"><label>WhatsApp Digits (no +)</label><input id="s-wa" value="${esc(c.whatsappNumber)}" /></div>
@@ -840,7 +840,7 @@
           <div class="field"><label>Instagram URL</label><input id="s-igu" value="${esc(c.instagramUrl)}" /></div>
           <div class="field"><label>Coordinates</label><input id="s-coords" value="${esc(c.coordinates)}" /></div>
         </div>
-        <div class="field"><label>Studio Location Label</label><input id="s-loc" value="${esc(c.location)}" /></div>
+        <div class="field"><label>Shop Location Label</label><input id="s-loc" value="${esc(c.location)}" /></div>
         <div class="field"><label>Google Maps URL</label><input id="s-maps" value="${esc(c.mapsUrl)}" /></div>
         <button type="submit" class="btn-dark">Save Contact Details</button>
       </form>
