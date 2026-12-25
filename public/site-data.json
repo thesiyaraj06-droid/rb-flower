@@ -12,14 +12,14 @@
     "phone": "+91 81288 02681",
     "whatsappNumber": "918128802681",
     "whatsappPrefill": "Hello RB Flower (Patel Flower Junagadh), I would love to inquire about flowers or decor for my event.",
-    "email": "hello@rbflower.in",
+    "email": "rajthesiya06@gmail.com",
     "instagramHandle": "@raj__thesiya",
     "instagramUrl": "https://www.instagram.com/raj__thesiya?bqrl=MWJwYTNqNHR1YTdobw==",
-    "location": "Junagadh, Gujarat · Fresh Flowers & Wedding Decor",
-    "shortLocation": "Junagadh, Gujarat",
+    "location": "Anandpur, Thesiya Farm, Junagadh, Gujarat",
+    "shortLocation": "Anandpur, Junagadh",
     "coordinates": "21.5222° N, 70.4579° E · Junagadh",
-    "mapsUrl": "https://maps.google.com/?q=Junagadh,Gujarat,India",
-    "mapsEmbedUrl": "https://maps.google.com/maps?q=Junagadh,Gujarat,India&z=13&output=embed"
+    "mapsUrl": "https://maps.google.com/?q=Anandpur,Thesiya+Farm,Junagadh,Gujarat,India",
+    "mapsEmbedUrl": "https://maps.google.com/maps?q=Anandpur,Junagadh,Gujarat,India&z=13&output=embed"
   },
   "hero": {
     "badge": "PATEL FLOWER JUNAGADH · RB FLOWER",
@@ -481,12 +481,12 @@
     "label": "Founder of RB Flower",
     "name": "Raj Thesiya",
     "heading": "RAJ THESIYA.",
-    "portrait": "/images/founder-raj.svg",
+    "portrait": "/images/founder-raj.jpg",
     "role": "Founder · RB Flower",
-    "city": "RB FLOWER · GUJARAT",
+    "city": "ANANDPUR, JUNAGADH",
     "bio": [
-      "Hi, I am Raj Thesiya, founder of RB Flower. My work revolves around turning fresh seasonal blooms into calm, memorable spaces — from intimate bouquets to full wedding floral styling.",
-      "Share a few lines about your journey, city, and specialty with me and I will update this biography right away (or edit it anytime inside /admin)."
+      "Hi, I am Raj Thesiya, founder of RB Flower (Patel Flower Junagadh). From Anandpur, Thesiya Farm in Junagadh, we craft fresh daily flower bouquets, mogra varmalas, wedding mandaps, car decor, and festive floral installations.",
+      "Every order is personally selected and styled with care — bringing honest freshness, lasting fragrance, and timeless floral elegance to celebrations across Junagadh and Saurashtra."
     ],
     "stats": [
       {
