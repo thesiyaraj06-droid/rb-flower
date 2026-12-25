@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://thesiyaraj06-droid.github.io/rb-flower/sitemap.xml

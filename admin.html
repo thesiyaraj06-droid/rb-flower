@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RB Flower — Admin Panel | Protected Management</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/admin.css" />
+</head>
+<body>
+  <!-- Auth Gate (Matches Reference Elevated Card Aesthetic) -->
+  <div id="auth-screen" class="auth-screen">
+    <div class="auth-card">
+      <div class="auth-top">
+        <a href="./" class="auth-logo" aria-label="RB Flower" style="align-items:center;gap:8px;">
+          <img src="./images/rb-logo.svg" alt="RB Flower" style="width:32px;height:32px;" />
+          <span class="brand-monogram">RB</span>
+          <span class="brand-sub">FLOWER</span>
+        </a>
+        <a href="./" class="btn-pill-sm">← SITE</a>
+      </div>
+
+      <span class="auth-badge" id="auth-badge">🔒 PROTECTED ACCESS</span>
+      <h1 id="auth-title" class="auth-title">RB Flower Admin Sign In</h1>
+      <p id="auth-subtitle" class="auth-subtitle">
+        Sign in to manage RB Flower (Patel Flower Junagadh) photos, bouquets, decor showcase, testimonials, orders, and website content.
+      </p>
+
+      <!-- Setup Form (First-Run Only) -->
+      <form id="setup-form" class="auth-form" hidden>
+        <div class="field">
+          <label for="setup-name">Admin Name</label>
+          <input id="setup-name" type="text" placeholder="Raj Thesiya" required />
+        </div>
+        <div class="field">
+          <label for="setup-email">Admin Email</label>
+          <input id="setup-email" type="email" placeholder="rajthesiya06@gmail.com" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="setup-password">Create Password (min 8 chars)</label>
+          <div class="password-wrap">
+            <input id="setup-password" type="password" placeholder="Create strong password..." minlength="8" required autocomplete="new-password" />
+            <button type="button" class="eye-btn" data-toggle-pass="setup-password" aria-label="Show password">👁</button>
+          </div>
+        </div>
+        <div id="setup-error" class="auth-error" hidden></div>
+        <button type="submit" class="btn-dark btn-full">CREATE ADMIN ACCOUNT</button>
+      </form>
+
+      <!-- Login Form -->
+      <form id="login-form" class="auth-form" hidden>
+        <div class="field">
+          <label for="login-email">Admin Email</label>
+          <input id="login-email" type="email" placeholder="Enter admin email..." required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="login-password">Password</label>
+          <div class="password-wrap">
+            <input id="login-password" type="password" placeholder="Enter password..." required autocomplete="current-password" />
+            <button type="button" class="eye-btn" data-toggle-pass="login-password" aria-label="Show password">👁</button>
+          </div>
+        </div>
+        <div id="login-error" class="auth-error" hidden></div>
+        <button type="submit" class="btn-dark btn-full">UNLOCK ADMIN PANEL</button>
+      </form>
+
+      <div id="auth-loading" class="auth-loading">Checking server session...</div>
+
+      <p class="auth-note">
+        Protected with server-side scrypt password hashing, rate limiting, and HTTP-only session cookies.
+      </p>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard Shell -->
+  <div id="admin-app" class="admin-app" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <a href="./" class="auth-logo" style="align-items:center;gap:6px;">
+          <img src="./images/rb-logo.svg" alt="RB Flower" style="width:26px;height:26px;" />
+          <span class="brand-monogram">RB</span>
+          <span class="brand-sub">FLOWER</span>
+        </a>
+        <span class="mono-meta">ADMIN CMS</span>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav" aria-label="Admin Navigation">
+        <button type="button" class="nav-item active" data-view="overview">Overview</button>
+        <button type="button" class="nav-item" data-view="gallery">Flowers &amp; Uploads</button>
+        <button type="button" class="nav-item" data-view="categories">Categories</button>
+        <button type="button" class="nav-item" data-view="showcase">Decor Showcase &amp; Reels</button>
+        <button type="button" class="nav-item" data-view="testimonials">Client Reviews</button>
+        <button type="button" class="nav-item" data-view="inquiries">Orders &amp; Inquiries <span id="nav-inq-badge" class="badge-count" hidden>0</span></button>
+        <button type="button" class="nav-item" data-view="content">Website Content</button>
+        <button type="button" class="nav-item" data-view="settings">Contact &amp; Security</button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="admin-user-card">
+          <div id="admin-user-name" class="user-name">Admin</div>
+          <div id="admin-user-email" class="user-email mono-meta"></div>
+        </div>
+        <div class="sidebar-foot-actions">
+          <a href="./" class="btn-outline btn-sm" target="_blank">View Site ↗</a>
+          <button type="button" id="logout-btn" class="btn-outline btn-sm">Log Out</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-left">
+          <button type="button" id="mobile-nav-btn" class="btn-outline btn-sm mobile-only">Menu</button>
+          <h2 id="view-title" class="view-title">Dashboard Overview</h2>
+        </div>
+        <div id="toast-bar" class="toast-bar" hidden></div>
+      </header>
+
+      <section class="view-content" id="view-container">
+        <!-- Rendered dynamically by admin.js -->
+      </section>
+    </main>
+  </div>
+
+  <!-- Generic Admin Modal -->
+  <div id="admin-modal" class="modal-backdrop" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modal-title" class="modal-title">Edit Item</h3>
+        <button type="button" id="modal-close" class="btn-outline btn-sm">✕</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./js/admin.js"></script>
+</body>
+</html>
