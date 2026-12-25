@@ -42,7 +42,7 @@ function defaultSiteData() {
       tagline: 'Patel Flower Junagadh — Fresh Bouquets, Varmalas & Wedding Floral Decor',
       bookingLabel: 'Booking 2026 / 2027 · Junagadh',
       filmCode: 'RB FLOWER · JUNAGADH',
-      footerNote: 'RB Flower (Patel Flower Junagadh) — bespoke wedding floral decor, handcrafted mogra varmalas, bridal bouquets, and fresh daily flowers in Junagadh, Gujarat.'
+      footerNote: 'RB Flower Junagadh (Patel Flower Junagadh) — trusted florist in Junagadh, Gujarat for wedding mandap decor, mogra varmalas, bridal bouquets, car decor, and fresh daily flowers.'
     },
     contact: {
       phone: '+91 81288 02681',
