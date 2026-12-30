@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="56" stroke="#C9A96E" stroke-width="1.4" opacity="0.8"/>
+  <circle cx="60" cy="60" r="49" stroke="#C9A96E" stroke-width="0.6" opacity="0.35"/>
+  <!-- Minimal Champagne Gold Lotus/Flower Crown -->
+  <g transform="translate(60 22)" stroke="#D8BD86" stroke-width="1.2" fill="#C9A96E" fill-opacity="0.2">
+    <path d="M0 -11 C4.5 -6.5 4.5 -1 0 2.5 C-4.5 -1 -4.5 -6.5 0 -11 Z"/>
+    <path d="M-10 -2.5 C-5.5 -5.5 -1.5 -3 0 2.5 C-4.5 3.5 -8.5 2 -10 -2.5 Z"/>
+    <path d="M10 -2.5 C5.5 -5.5 1.5 -3 0 2.5 C4.5 3.5 8.5 2 10 -2.5 Z"/>
+    <circle cx="0" cy="2.5" r="1.6" fill="#E6CFA0"/>
+  </g>
+  <!-- Serif RB Monogram -->
+  <text x="50%" y="61%" dominant-baseline="middle" text-anchor="middle" fill="#F6F2E9" font-family="Georgia, 'Times New Roman', serif" font-weight="600" font-size="44" letter-spacing="-2">RB</text>
+  <line x1="34" y1="84" x2="86" y2="84" stroke="#C9A96E" stroke-width="0.9" opacity="0.8"/>
+  <text x="50%" y="94" dominant-baseline="middle" text-anchor="middle" fill="#C9A96E" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="8.5" letter-spacing="3.8">FLOWER</text>
+</svg>
