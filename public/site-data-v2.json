@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "version": "2.0",
+    "announcementBar": {
+      "enabled": true,
+      "text": "Wedding Season 2026 / 2027 Bookings Open — Direct Farm-Fresh Florals from Anandpur, Junagadh",
+      "ctaText": "Book on WhatsApp",
+      "ctaLink": "https://wa.me/918128802681"
+    },
+    "seo": {
+      "title": "RB Flower Junagadh — Royal Wedding Florist & Patel Flower | Fresh Flowers",
+      "description": "RB Flower Junagadh (Patel Flower Junagadh) — Luxury florist at Anandpur, Thesiya Farm, Junagadh for wedding mandap decoration, bridal bouquets, mogra varmalas, car decor, and fresh flowers by Raj Thesiya.",
+      "keywords": "RB Flower, RB Flower Junagadh, florist Junagadh, Patel flower Junagadh, flower Junagadh, Patel flower, wedding flowers Junagadh, mandap decoration Junagadh, bridal bouquet Junagadh, varmala Junagadh"
+    }
+  },
+  "brand": {
+    "name": "RB FLOWER",
+    "subtitle": "PATEL FLOWER · JUNAGADH",
+    "logo": "/images/rb-logo-gold.svg",
+    "tagline": "Luxury Wedding Florals, Fresh Bouquets & Bespoke Decor"
+  },
+  "contact": {
+    "phone": "+91 81288 02681",
+    "whatsapp": "918128802681",
+    "email": "rajthesiya06@gmail.com",
+    "instagramHandle": "@raj__thesiya",
+    "instagramUrl": "https://www.instagram.com/raj__thesiya?bqrl=MWJwYTNqNHR1YTdobw==",
+    "address": "Anandpur, Thesiya Farm, Junagadh, Gujarat",
+    "shortAddress": "Anandpur, Junagadh",
+    "hours": "Daily · 7:00 AM – 10:00 PM",
+    "mapsUrl": "https://maps.google.com/?q=Anandpur,Thesiya+Farm,Junagadh,Gujarat,India",
+    "mapsEmbedUrl": "https://maps.google.com/maps?q=Anandpur,Junagadh,Gujarat,India&z=13&output=embed"
+  },
+  "hero": {
+    "eyebrow": "ANANDPUR, THESIYA FARM · JUNAGADH, GUJARAT",
+    "heading": "Where Every Bloom Becomes Royal Art.",
+    "highlightWord": "Royal Art.",
+    "subheading": "Bespoke wedding mandaps, fragrant mogra varmalas, bridal bouquets, and luxury floral styling crafted fresh daily by RB Flower (Patel Flower Junagadh).",
+    "primaryCta": "Explore Flower Catalog",
+    "secondaryCta": "Order on WhatsApp",
+    "slides": [
+      {
+        "id": "h1",
+        "title": "Ivory Garden Arch",
+        "subtitle": "Heritage Courtyard Installation",
+        "tag": "Wedding Florals",
+        "image": "/images/flower-arch.jpg"
+      },
+      {
+        "id": "h2",
+        "title": "Royal Floral Mandap",
+        "subtitle": "Draped Silk & Fresh Mogra",
+        "tag": "Mandap & Stage",
+        "image": "/images/flower-mandap.jpg"
+      },
+      {
+        "id": "h3",
+        "title": "Candlelit Reception",
+        "subtitle": "White Roses, Orchids & Brass",
+        "tag": "Evening Decor",
+        "image": "/images/flower-reception.jpg"
+      },
+      {
+        "id": "h4",
+        "title": "Mogra Ceiling Canopy",
+        "subtitle": "Suspended Jasmine Gardens",
+        "tag": "Grand Entry",
+        "image": "/images/flower-canopy.jpg"
+      }
+    ],
+    "ticker": [
+      "Fresh Daily from Thesiya Farm",
+      "Wedding Mandap & Stage Decor",
+      "Handcrafted Mogra & Rose Varmalas",
+      "Bridal Bouquets & Silk Wraps",
+      "Luxury Car & Entry Styling",
+      "Haldi Marigold & Brass Urlis",
+      "Patel Flower Junagadh · Est. Locally"
+    ],
+    "microStats": [
+      { "value": "100%", "label": "Farm-Fresh Daily" },
+      { "value": "350+", "label": "Celebrations Styled" },
+      { "value": "24/7", "label": "WhatsApp Ordering" }
+    ]
+  },
+  "about": {
+    "eyebrow": "02 / OUR HERITAGE",
+    "heading": "Freshness Rooted in Anandpur, Junagadh.",
+    "paragraphs": [
+      "At RB Flower (Patel Flower Junagadh), every garland, bouquet, and wedding mandap begins before sunrise at Thesiya Farm — where fresh stems are carefully chosen for fragrance, color harmony, and lasting beauty.",
+      "Led by Raj Thesiya, we blend traditional Gujarati warmth with refined international floral aesthetics for weddings, receptions, festive homes, and thoughtful daily gifting across Junagadh and Saurashtra."
+    ],
+    "images": [
+      { "src": "/images/flower-studio.jpg", "caption": "RB Flower Design Workbench" },
+      { "src": "/images/flower-peonies.jpg", "caption": "Hand-tied Blush Peony Wrap" }
+    ],
+    "stats": [
+      { "value": "100%", "label": "Fresh Stems", "sub": "Picked daily" },
+      { "value": "350+", "label": "Events Styled", "sub": "Junagadh & Saurashtra" },
+      { "value": "50+", "label": "Bloom Varieties", "sub": "Seasonal & exotic" },
+      { "value": "4.9★", "label": "Client Love", "sub": "Trusted local florist" }
+    ]
+  },
+  "categories": [
+    "All",
+    "Wedding Florals",
+    "Mandap & Stage",
+    "Bridal Bouquets",
+    "Varmala & Garlands",
+    "Car & Entry Decor",
+    "Table Styling",
+    "Festive & Marigold"
+  ],
+  "catalog": [
+    { "id": "c1", "name": "Ivory Garden Arch", "category": "Wedding Florals", "price": "Custom Quote", "tag": "Signature", "image": "/images/flower-arch.jpg", "desc": "Organic courtyard arch overflowing with ivory garden roses, orchids, and soft eucalyptus." },
+    { "id": "c2", "name": "Peony Bridal Bouquet", "category": "Bridal Bouquets", "price": "From ₹2,499", "tag": "Bestseller", "image": "/images/flower-bouquet.jpg", "desc": "Sculpted hand-tied bouquet with peonies, garden roses, jasmine, and champagne silk ribbon." },
+    { "id": "c3", "name": "Heritage Silk & Floral Mandap", "category": "Mandap & Stage", "price": "Custom Quote", "tag": "Royal", "image": "/images/flower-mandap.jpg", "desc": "Symmetrical ivory silk drapes paired with fragrant mogra hangings and peach roses." },
+    { "id": "c4", "name": "Mogra & Blush Rose Varmala", "category": "Varmala & Garlands", "price": "From ₹1,899", "tag": "Fresh Daily", "image": "/images/flower-varmala.jpg", "desc": "Lightweight hand-woven wedding garlands pairing fresh jasmine with pastel spray roses." },
+    { "id": "c5", "name": "Haldi Marigold Archway", "category": "Festive & Marigold", "price": "From ₹7,500", "tag": "Festive", "image": "/images/flower-marigold.jpg", "desc": "Cascading curtains of golden marigold and white jasmine framing sunlit ceremonies." },
+    { "id": "c6", "name": "Candlelit Reception Runner", "category": "Table Styling", "price": "Custom Quote", "tag": "Luxury", "image": "/images/flower-reception.jpg", "desc": "Low lush banquet runners of white roses and orchids with brass taper candles." },
+    { "id": "c7", "name": "Mogra Ceiling Canopy", "category": "Mandap & Stage", "price": "Custom Quote", "tag": "Grand", "image": "/images/flower-canopy.jpg", "desc": "Floating courtyard garden canopy crafted from hundreds of suspended jasmine strands." },
+    { "id": "c8", "name": "Vintage Car Floral Garland", "category": "Car & Entry Decor", "price": "From ₹3,500", "tag": "Popular", "image": "/images/flower-car.jpg", "desc": "Minimalist wedding car garland with cream roses, orchids, and flowing ivory ribbons." },
+    { "id": "c9", "name": "Blush Peony Gift Wrap", "category": "Bridal Bouquets", "price": "From ₹1,499", "tag": "Gifting", "image": "/images/flower-peonies.jpg", "desc": "Artfully wrapped blush peonies and sweet peas tied with warm bronze silk ribbon." },
+    { "id": "c10", "name": "Sculptural Orchid Vessel", "category": "Table Styling", "price": "From ₹2,200", "tag": "Minimal", "image": "/images/flower-vase.jpg", "desc": "Arching white orchids and garden roses styled in a matte ceramic stone vessel." },
+    { "id": "c11", "name": "Crimson Rose & Lotus Urli", "category": "Festive & Marigold", "price": "From ₹1,299", "tag": "Welcome", "image": "/images/flower-urli.jpg", "desc": "Hammered brass urli bowl styled with velvety crimson roses and pink lotus blossoms." },
+    { "id": "c12", "name": "Atelier Seasonal Selection", "category": "Bridal Bouquets", "price": "From ₹999", "tag": "Daily Fresh", "image": "/images/flower-studio.jpg", "desc": "Custom-picked seasonal hydrangeas, ranunculus, and roses crafted to your mood." }
+  ],
+  "showcase": [
+    { "id": "s1", "type": "decor", "featured": true, "title": "Royal Ivory Courtyard Mandap", "location": "Junagadh Heritage Venue", "year": "2026", "badge": "Signature Install", "image": "/images/flower-mandap.jpg", "videoUrl": "", "desc": "Full courtyard transformation with draped ivory silk, mogra chandeliers, and brass urlis." },
+    { "id": "s2", "type": "reel", "featured": false, "title": "Mogra Canopy — Hanging Floral Reel", "location": "Saurashtra Wedding", "year": "2026", "badge": "01:30 Reel", "image": "/images/flower-canopy.jpg", "videoUrl": "", "desc": "Behind the scenes of weaving and suspending hundreds of fresh jasmine strands." },
+    { "id": "s3", "type": "reel", "featured": false, "title": "Evening Reception — Candlelit Florals", "location": "Junagadh Celebration", "year": "2026", "badge": "01:15 Reel", "image": "/images/flower-reception.jpg", "videoUrl": "", "desc": "Warm candlelight glowing across overflowing white rose and orchid banquet runners." },
+    { "id": "s4", "type": "decor", "featured": false, "title": "Golden Haldi Marigold Suite", "location": "Anandpur Residence", "year": "2026", "badge": "Festive Decor", "image": "/images/flower-marigold.jpg", "videoUrl": "", "desc": "Abundant golden marigold curtains balanced with white mogra strands and brass urlis." }
+  ],
+  "packages": [
+    { "id": "pk1", "name": "Bridal Essentials", "price": "From ₹5,999", "badge": "Popular", "features": ["2 Handcrafted Mogra & Rose Varmalas", "1 Sculpted Bridal Bouquet", "Fresh Hair Gajra & Boutonniere", "Morning Delivery in Junagadh"] },
+    { "id": "pk2", "name": "Royal Wedding Suite", "price": "Custom Quote", "badge": "Signature", "highlight": true, "features": ["Full Floral Mandap & Stage Decor", "Grand Entry Arch & Ceiling Canopy", "Wedding Car Floral Styling", "Reception Table Runners & Brass Urlis"] },
+    { "id": "pk3", "name": "Haldi & Festive Combo", "price": "From ₹9,999", "badge": "Festive", "features": ["Marigold & Jasmine Backdrop Drapes", "Welcome Brass Urli Lotus Bowls", "Home Entrance Toran & Garlands", "Full On-Site Setup & Cleanup"] }
+  ],
+  "whyChoose": [
+    { "num": "01", "title": "Farm-Fresh Daily", "desc": "Sourced every morning from Anandpur, Thesiya Farm & trusted growers so blooms stay vibrant all day." },
+    { "num": "02", "title": "Custom Color Matching", "desc": "Every garland and bouquet is tailored precisely to your bridal lehenga, sherwani, and venue palette." },
+    { "num": "03", "title": "On-Time Setup", "desc": "Dedicated local Junagadh & Saurashtra team ensuring stress-free completion before guests arrive." },
+    { "num": "04", "title": "Direct WhatsApp Care", "desc": "Speak straight with Raj Thesiya for instant quotes, custom ideas, and transparent pricing." }
+  ],
+  "founder": {
+    "eyebrow": "08 / FOUNDER & FLORAL DIRECTOR",
+    "name": "Raj Thesiya",
+    "role": "Founder · RB Flower (Patel Flower Junagadh)",
+    "city": "Anandpur, Thesiya Farm · Junagadh",
+    "portrait": "/images/founder-raj.jpg",
+    "bio": [
+      "Hi, I am Raj Thesiya, founder of RB Flower (Patel Flower Junagadh). From Anandpur, Thesiya Farm in Junagadh, we craft fresh daily flower bouquets, mogra varmalas, wedding mandaps, car decor, and festive floral installations.",
+      "Every order is personally selected and styled with care — bringing honest freshness, lasting fragrance, and royal floral elegance to celebrations across Junagadh and Saurashtra."
+    ],
+    "stats": [
+      { "value": "100%", "label": "Fresh Stems" },
+      { "value": "350+", "label": "Events Styled" },
+      { "value": "24/7", "label": "Direct Support" }
+    ]
+  },
+  "process": [
+    { "num": "01", "title": "Consult", "desc": "Share your event date, venue, and flower vision over WhatsApp or call." },
+    { "num": "02", "title": "Curate", "desc": "Choose colors, seasonal blooms, garlands, and transparent package pricing." },
+    { "num": "03", "title": "Farm Pick", "desc": "Hand-select fresh roses, mogra, orchids, and marigolds at sunrise." },
+    { "num": "04", "title": "Handcraft", "desc": "Weave every varmala, bouquet, and centerpiece carefully by hand." },
+    { "num": "05", "title": "Install", "desc": "On-time venue styling with freshness checks so every petal shines." }
+  ],
+  "palettes": [
+    { "id": "pl1", "name": "Royal Ivory & Gold", "colors": ["#F6F2E9", "#C9A96E", "#6F7B68", "#181C19"], "flowers": "Garden Roses, White Orchids, Mogra & Eucalyptus", "image": "/images/flower-arch.jpg" },
+    { "id": "pl2", "name": "Crimson & Heritage Brass", "colors": ["#7A1F28", "#C9A96E", "#E6B0B8", "#2B1E1A"], "flowers": "Velvet Red Roses, Pink Lotus & Brass Urlis", "image": "/images/flower-urli.jpg" },
+    { "id": "pl3", "name": "Haldi Marigold Sunshine", "colors": ["#E28D1D", "#F5C443", "#F6F2E9", "#5C6B43"], "flowers": "Golden Marigold, Yellow Genda & White Jasmine", "image": "/images/flower-marigold.jpg" },
+    { "id": "pl4", "name": "Soft Blush & Pearl", "colors": ["#EBC6C9", "#F6F2E9", "#B4916E", "#8B9A86"], "flowers": "Blush Peonies, Sweet Peas & Champagne Ribbon", "image": "/images/flower-peonies.jpg" }
+  ],
+  "reviews": [
+    { "id": "r1", "name": "Priya & Dev (Sample)", "event": "Wedding Mandap · Junagadh", "rating": 5, "quote": "Every flower stayed fresh till late night. Our ivory mandap and mogra garlands looked straight out of a luxury magazine." },
+    { "id": "r2", "name": "Meera Patel (Sample)", "event": "Bridal Bouquet & Varmala", "rating": 5, "quote": "Raj matched my pastel lehenga perfectly with blush roses and silk ribbon. Fast WhatsApp response and beautiful finish." },
+    { "id": "r3", "name": "Kabir & Ananya (Sample)", "event": "Reception & Car Decor", "rating": 5, "quote": "From the vintage car floral garland to candlelit reception runners, RB Flower delivered early and exceeded expectations." }
+  ],
+  "faqs": [
+    { "q": "Where is RB Flower (Patel Flower Junagadh) located?", "a": "RB Flower (Patel Flower Junagadh) is located at Anandpur, Thesiya Farm, Junagadh, Gujarat. Call or WhatsApp +91 81288 02681 anytime." },
+    { "q": "What floral services does RB Flower offer in Junagadh?", "a": "Wedding mandap & stage decoration, bridal bouquets, mogra & rose varmala garlands, car decor, table styling, brass urli lotus bowls, and Haldi marigold decor." },
+    { "q": "How do I book flowers or wedding decor?", "a": "Simply tap any WhatsApp button (+91 81288 02681), email rajthesiya06@gmail.com, message @raj__thesiya on Instagram, or submit the order form." },
+    { "q": "Which areas do you deliver to?", "a": "We serve Junagadh, Anandpur, and wedding or celebration venues across Saurashtra and Gujarat." }
+  ]
+}

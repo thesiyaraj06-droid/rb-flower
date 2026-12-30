@@ -95,8 +95,30 @@ function publicPayload(data) {
 }
 
 // ---------- Public API ----------
+const V2_SITE_FILE = path.join(PUBLIC_DIR, 'site-data-v2.json');
+
 app.get('/api/public/site', (_req, res) => {
   res.json(publicPayload(getSiteData()));
+});
+
+app.get('/api/v2/site', (_req, res) => {
+  try {
+    const raw = fs.readFileSync(V2_SITE_FILE, 'utf8');
+    res.type('application/json').send(raw);
+  } catch {
+    res.status(404).json({ error: 'site-data-v2.json not found' });
+  }
+});
+
+app.put('/api/admin/v2/site', requireAuth, (req, res) => {
+  const payload = req.body;
+  if (!payload || typeof payload !== 'object' || !payload.brand || !payload.hero) {
+    return res.status(400).json({ error: 'Invalid RB Flower v2 data structure.' });
+  }
+  const tmp = `${V2_SITE_FILE}.${process.pid}.${Date.now()}.tmp`;
+  fs.writeFileSync(tmp, JSON.stringify(payload, null, 2), 'utf8');
+  fs.renameSync(tmp, V2_SITE_FILE);
+  res.json({ ok: true, updatedAt: new Date().toISOString() });
 });
 
 app.post('/api/inquiries', (req, res) => {
